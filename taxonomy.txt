@@ -230,6 +230,9 @@ Round Start / KO Banner | Presentation | banner,round | Street Fighter;Tekken;Mo
 Quick Time Event Prompt | Prompt | qte,button | God of War;Resident Evil 4;Batman Arkham | Pop-up button prompts during cinematic actions.
 Counter Prompt Indicator | Prompt | counter,prompt | Batman Arkham;Shadow of Mordor;Spider-Man | The icon above enemies that signals a counter window.
 Posture / Stagger Meter | Resource | posture,stagger,bar | Sekiro;Final Fantasy VII Remake;Lies of P | A meter that fills toward a stagger break.
+Enemy Attack Tell | Telegraph | telegraph,warning,readability | Star Wars Jedi: Fallen Order;The Division 2;Sekiro | A glow, marker or icon on an enemy that warns which attack is coming, such as unblockable, rush or ranged. | enemies
+Enemy Armor Bar & Break | Health | armor,health,bar | Borderlands 3;The Division 2;Warframe | An armor layer over the health bar that chips away as it is shot and shows a clear moment when it breaks.
+Enemy Status & Intent Icons | Status | status,icon,intent | The Division 2;XCOM 2;Divinity Original Sin 2 | Icons over an enemy that report what it is doing or suffering: burning, shocked, healing, raising the alarm. | enemies
 # CAT exploration | Exploration & Traversal | Getting around the world outside of fights.
 Walk Cycle | Ground | walk,loop | Red Dead Redemption 2;Journey;Animal Crossing | The everyday relaxed walk loop.
 Jog / Run (Explore) | Ground | run,loop | Zelda Breath of the Wild;Okami;Genshin Impact | The default travel run without a weapon drawn.

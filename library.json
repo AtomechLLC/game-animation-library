@@ -14566,6 +14566,13 @@
      "source": "Article",
      "game": "",
      "note": "Delayed attacks and telegraph manipulation"
+    },
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
     }
    ],
    "gifs": [
@@ -14660,6 +14667,13 @@
      "source": "Wiki",
      "game": "Sekiro",
      "note": "Red kanji perilous warning symbol explained"
+    },
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
     }
    ],
    "gifs": [
@@ -17577,7 +17591,15 @@
    ],
    "description": "A notice or skull that confirms an elimination.",
    "search_query": "Kill Feed / Kill Confirmation animation video game",
-   "references": [],
+   "references": [
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
+    }
+   ],
    "gifs": [
     {
      "page_url": "https://tenor.com/view/valorant-crashies-ace-boom-rope-gif-26623702",
@@ -17603,6 +17625,20 @@
      "host": "Tenor",
      "local": "gifs/ui.kill-feed-kill-confirmation-2.webp",
      "source_url": "https://media.tenor.com/8Mev3E68ZecAAAA1/kill-death-animation-valorant-detained-in-chains-play-valorant.webp"
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_630a56efe0a84998aa2f4c3683c9f36a~mv2.gif",
+     "title": "Headshot: a skull replaces the enemy player nameplate after a headshot kill",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.kill-feed-kill-confirmation-dov-0.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_630a56efe0a84998aa2f4c3683c9f36a~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Headshot: a skull replaces the enemy player nameplate after a headshot kill"
+     }
     }
    ]
   },
@@ -18163,6 +18199,309 @@
      "local": "gifs/ui.posture-stagger-meter-0.webp",
      "source_url": "https://media.tenor.com/XIyf_MPosjUAAAA1/genichiro-sekiro-parry-deathblow.webp"
     }
+   ]
+  },
+  {
+   "id": "ui.enemy-attack-tell",
+   "name": "Enemy Attack Tell",
+   "category": "ui",
+   "subcategory": "Telegraph",
+   "tags": [
+    "telegraph",
+    "warning",
+    "readability"
+   ],
+   "example_games": [
+    "Star Wars Jedi: Fallen Order",
+    "The Division 2",
+    "Sekiro"
+   ],
+   "description": "A glow, marker or icon on an enemy that warns which attack is coming, such as unblockable, rush or ranged.",
+   "search_query": "Enemy Attack Tell animation video game",
+   "references": [
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
+    }
+   ],
+   "gifs": [
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_2d8e9c7640704013b35d0b93a6cf4276~mv2.gif",
+     "title": "Unstoppable attack: the enemy flashes red before a strike that cannot be blocked",
+     "game": "Star Wars Jedi: Fallen Order",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-attack-tell-dov-0.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_2d8e9c7640704013b35d0b93a6cf4276~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Unstoppable attack: the enemy flashes red before a strike that cannot be blocked"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_17946141c09a48228b97fb1090095cd5~mv2.gif",
+     "title": "Shooting attack: a red flash on the shooter just before the bolt is fired",
+     "game": "Star Wars Jedi: Fallen Order",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-attack-tell-dov-1.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_17946141c09a48228b97fb1090095cd5~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Shooting attack: a red flash on the shooter just before the bolt is fired"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_e67cb90303f146a785ddd849d86516f5~mv2.gif",
+     "title": "Shooting attack: a red light marks the enemy about to open fire",
+     "game": "Star Wars Jedi: Fallen Order",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-attack-tell-dov-2.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_e67cb90303f146a785ddd849d86516f5~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Shooting attack: a red light marks the enemy about to open fire"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_0dc746d530f94e0a9930b819dc04b08d~mv2.gif",
+     "title": "Shooting attack and armor: the enemy card shows its armor and the shot it is about to take",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-attack-tell-dov-3.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_0dc746d530f94e0a9930b819dc04b08d~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Shooting attack and armor: the enemy card shows its armor and the shot it is about to take"
+     }
+    }
+   ],
+   "also": [
+    "enemies"
+   ]
+  },
+  {
+   "id": "ui.enemy-armor-bar-break",
+   "name": "Enemy Armor Bar & Break",
+   "category": "ui",
+   "subcategory": "Health",
+   "tags": [
+    "armor",
+    "health",
+    "bar"
+   ],
+   "example_games": [
+    "Borderlands 3",
+    "The Division 2",
+    "Warframe"
+   ],
+   "description": "An armor layer over the health bar that chips away as it is shot and shows a clear moment when it breaks.",
+   "search_query": "Enemy Armor Bar & Break animation video game",
+   "references": [
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
+    }
+   ],
+   "gifs": [
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_3b50b4f3f2094cc08d09a0e1d6b5f0a0~mv2.gif",
+     "title": "Armor reduced: the yellow armor bar drains under fire before the health bar",
+     "game": "Borderlands 3",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-armor-bar-break-dov-0.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_3b50b4f3f2094cc08d09a0e1d6b5f0a0~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Armor reduced: the yellow armor bar drains under fire before the health bar"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_68bb0867f6d74434be332086e2868944~mv2.gif",
+     "title": "Armor removed: the armor bar empties and the enemy is left with health only",
+     "game": "Borderlands 3",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-armor-bar-break-dov-1.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_68bb0867f6d74434be332086e2868944~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Armor removed: the armor bar empties and the enemy is left with health only"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_fce7d4a2afcb46709667c7aacf076ba0~mv2.gif",
+     "title": "Armor removed: the armor segments above a Rusher break off one by one",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-armor-bar-break-dov-2.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_fce7d4a2afcb46709667c7aacf076ba0~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Armor removed: the armor segments above a Rusher break off one by one"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ui.enemy-status-intent-icons",
+   "name": "Enemy Status & Intent Icons",
+   "category": "ui",
+   "subcategory": "Status",
+   "tags": [
+    "status",
+    "icon",
+    "intent"
+   ],
+   "example_games": [
+    "The Division 2",
+    "XCOM 2",
+    "Divinity Original Sin 2"
+   ],
+   "description": "Icons over an enemy that report what it is doing or suffering: burning, shocked, healing, raising the alarm.",
+   "search_query": "Enemy Status & Intent Icons animation video game",
+   "references": [
+    {
+     "title": "Attack Tells, UI Patterns by Ostap Dovbush",
+     "url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "source": "Collection",
+     "game": "",
+     "note": "HUD warnings and enemy status icons from The Division 2, Jedi: Fallen Order, Borderlands 3 and more, with close-ups"
+    }
+   ],
+   "gifs": [
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_27945714a50445fbb0b41775a6a1a6f3~mv2.gif",
+     "title": "Fire damage: a burning icon appears over the enemy health bar",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-0.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_27945714a50445fbb0b41775a6a1a6f3~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Fire damage: a burning icon appears over the enemy health bar"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_e437e6eaaa1e41afab9baa4d22d4c270~mv2.gif",
+     "title": "Fire damage: the enemy is set alight and its status icon updates",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-1.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_e437e6eaaa1e41afab9baa4d22d4c270~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Fire damage: the enemy is set alight and its status icon updates"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_490bb66d985b4609ad58899794333f5c~mv2.gif",
+     "title": "Enemy shocked: a shock icon over the enemy seen through a scope",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-2.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_490bb66d985b4609ad58899794333f5c~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Enemy shocked: a shock icon over the enemy seen through a scope"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_21076e43dcee4de0ae00dc813d0daff8~mv2.gif",
+     "title": "Enemy heal: a healing icon while the enemy restores health",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-3.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_21076e43dcee4de0ae00dc813d0daff8~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Enemy heal: a healing icon while the enemy restores health"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_4ca3c03564634209aa68af494cb7cd04~mv2.gif",
+     "title": "Ability apply: a Controller enemy applies its ability and the icon shows it",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-4.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_4ca3c03564634209aa68af494cb7cd04~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Ability apply: a Controller enemy applies its ability and the icon shows it"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_f4c58bf1bd694c3f82d1a3a9eec19968~mv2.gif",
+     "title": "Launching drone, then suppressed: two status icons in a row",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-5.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_f4c58bf1bd694c3f82d1a3a9eec19968~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Launching drone, then suppressed: two status icons in a row"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_9630329b0bbf4304a9a5d90e694ec2d0~mv2.gif",
+     "title": "Alarm: an icon marks the enemy running to raise the alarm",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-6.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_9630329b0bbf4304a9a5d90e694ec2d0~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Alarm: an icon marks the enemy running to raise the alarm"
+     }
+    },
+    {
+     "page_url": "https://mumedko.wixsite.com/uipatterns/attack-tells",
+     "media_url": "https://static.wixstatic.com/media/1dde6d_f03e01f3ef774383b25826778094420b~mv2.gif",
+     "title": "Many statuses: several status icons stacked over one enemy",
+     "game": "The Division 2",
+     "host": "UI Patterns by Ostap Dovbush",
+     "local": "gifs/ui.enemy-status-intent-icons-dov-7.webp",
+     "source_url": "https://static.wixstatic.com/media/1dde6d_f03e01f3ef774383b25826778094420b~mv2.gif",
+     "screened": {
+      "verdict": "added",
+      "confidence": "high",
+      "what": "Many statuses: several status icons stacked over one enemy"
+     }
+    }
+   ],
+   "also": [
+    "enemies"
    ]
   },
   {

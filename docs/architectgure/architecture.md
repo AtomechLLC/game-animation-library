@@ -23,7 +23,7 @@ Initial baseline: 2026-11-03, commit `38f508f`. Counts below reflect `library.js
 
 ## 1. Scope and sources
 
-Action Atlas groups examples of similar actions across games into animation entries. It currently contains 338 entries in 21 categories. An entry's `gifs` can contain clips from multiple games; an entry count is not a clip count.
+Action Atlas groups examples of similar actions across games into animation entries. It currently contains 341 entries in 21 categories. An entry's `gifs` can contain clips from multiple games; an entry count is not a clip count.
 
 | Source | Responsibility |
 |---|---|
@@ -61,7 +61,7 @@ flowchart LR
 | Animation `tags` | An array of strings, filtered independently of category and domain |
 | Other animation fields | `name`, `description`, `example_games`, `search_query`, `references`, `gifs`, and related metadata |
 
-Animations do not store their own `domain`; their primary category supplies the single domain used by filters and detail display. `All` is a UI filter state, not a stored domain. Cross-listing with `also` neither copies the entry nor changes its ID. Changing the primary category or name and rebuilding the index can change the ID, so existing links and ID-based clip mappings must also be checked.
+Animations do not store their own `domain`; their primary category supplies the single domain used by filters and detail display. `All` is a UI filter state, not a stored domain. Cross-listing with `also` neither copies the entry nor changes its ID. Besides Mobility, two Combat UI entries (Enemy Attack Tell, Enemy Status & Intent Icons) are cross-listed in `enemies`; both categories are Combat, so no domain result changes. Changing the primary category or name and rebuilding the index can change the ID, so existing links and ID-based clip mappings must also be checked.
 
 This example contains only the relevant classification fields from the actual Dash entry:
 
@@ -195,7 +195,7 @@ Different filters are combined with AND. `subcategory` contributes to search and
 
 Category buttons in both the sidebar and the top category ruler use **the domains of their member entries**, including primary and additional memberships. All shows every category. Combat and Non-combat show a category when at least one member entry's primary category has the selected domain. The shared `categoryAvailable` helper checks only domain and membership, so search, game, tags, and Show filters cannot hide these buttons; they can reduce a displayed count to zero. Category counts ignore only the current category condition and count each matching entry under its `cats`; All categories counts entries. The sum of category counts can therefore exceed the total entry count. Game and tag counts similarly ignore their own filter condition while retaining the others.
 
-The header summary beside the domain buttons updates on every render and depends only on the selected domain. It counts each entry once using its primary category's domain and counts categories using the same availability rule as the sidebar and ruler. All shows `338 entries · 21 categories`, Combat shows `220 entries · 13 categories` (including Mobility), and Non-combat shows `118 entries · 9 categories`. Category, search, game, tag, and Show filters do not change this summary, even when they produce zero results; the results heading separately reports the filtered animation, GIF, and reference counts.
+The header summary beside the domain buttons updates on every render and depends only on the selected domain. It counts each entry once using its primary category's domain and counts categories using the same availability rule as the sidebar and ruler. All shows `341 entries · 21 categories`, Combat shows `223 entries · 13 categories` (including Mobility), and Non-combat shows `118 entries · 9 categories`. Category, search, game, tag, and Show filters do not change this summary, even when they produce zero results; the results heading separately reports the filtered animation, GIF, and reference counts.
 
 Cards show the primary category name. The detail sheet's Domain and Category also come from the primary category; additional categories appear as separate `Also in` buttons. Clicking one closes the sheet and selects that category. It preserves the current domain whenever the target category has any member entry in that domain, using the same `categoryAvailable` helper as the menus. Only a target with no members in the current domain changes the domain to All. Other filters such as search, game, tags, and Show remain active, even when they leave no matching results. Clicking a top-level domain button clears the category selection.
 
@@ -235,7 +235,7 @@ The main access path is **Action Atlas > All, Combat, or Non-combat > Category: 
 | Mobility & Movement | Included through `also` when All or Combat is selected; excluded under Non-combat |
 | Dash card and detail sheet | Primary category remains Defense & Evasion; the detail sheet adds Dodge and reports Domain as Combat |
 
-Combat and Non-combat are mutually exclusive sets of entries: 220 Combat and 118 Non-combat entries form the 338-entry All result. Cross-listing can span categories from both domains without changing an entry's primary domain. The Mobility category button appears in all three domain views because it has members in both domains; use All to browse the complete Mobility collection.
+Combat and Non-combat are mutually exclusive sets of entries: 223 Combat and 118 Non-combat entries form the 341-entry All result. Cross-listing can span categories from both domains without changing an entry's primary domain. The Mobility category button appears in all three domain views because it has members in both domains; use All to browse the complete Mobility collection.
 
 Mobility does not automatically collect every movement animation. Only explicit primary or additional memberships include an entry. For example, Jump and Crouch Walk are included, whereas Run Cycle and swimming entries currently are not. Its subcategories mix spatial labels such as Air/Ground with movement methods such as Dash/Jump/Grapple, and the page displays them in a single card list.
 
