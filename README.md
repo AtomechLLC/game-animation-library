@@ -50,6 +50,8 @@ only the three app pages. `server.js` serves `sitemap.xml` and `robots.txt` and 
 memory, deployment size) in an installed Chrome and writes a JSON file; `--base` points it at another copy and
 `--only` picks scenarios. The baseline and how to read it are in `docs/reports/performance-2026-10/baseline.md`.
 
+The attack tell and enemy status HUD clips are from [UI Patterns](https://mumedko.wixsite.com/uipatterns/attack-tells) by Ostap Dovbush; each clip names him and links to his page.
+
 The app switcher icons (Atlas, High kick and Histogram) are by Delapouite from [game-icons.net](https://game-icons.net/), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); each app's footer credits them.
 
 ### Site preview image
@@ -107,6 +109,7 @@ See the [classification architecture (Markdown + Mermaid)](docs/architectgure/ar
 To add animations: append lines to taxonomy.txt, rebuild index.json, rerun merge.py, republish the page.
 
 - `gifs/` — downloaded copies (Tenor's 200px animated WebP, Giphy's 200w WebP), one per GIF that could be fetched. `local` is the path, `source_url` the file it came from. Tenor links whose page id is 18-20 digits map straight to a media URL; older 7-8 digit ids could not be resolved, so those links stay page-only.
+- `add_uipatterns.py` — adds 16 HUD clips from Ostap Dovbush's [UI Patterns: Attack Tells](https://mumedko.wixsite.com/uipatterns/attack-tells) (The Division 2, Star Wars Jedi: Fallen Order, Borderlands 3). It creates three Combat UI entries (Enemy Attack Tell, Enemy Armor Bar & Break, Enemy Status & Intent Icons, also in `taxonomy.txt`), adds a headshot clip to Kill Feed / Kill Confirmation, and cites the page on those entries and the two enemy telegraph entries. Clips are 400px WebP at `gifs/<id>-dov-<n>.webp`, credited as host `UI Patterns by Ostap Dovbush`; rerunning skips clips already present and blocked ones.
 - `add_ufd.py` — adds Super Smash Bros. Ultimate hitbox GIFs from [Ultimate Frame Data](https://ultimateframedata.com) to 68 entries (133 GIFs: melee, magic, ranged, defense, fighting, enemies, exploration, interaction, sports and more), saved as 400px WebP at `gifs/<id>-ufd-<n>.webp` (host `Ultimate Frame Data`). The mapping is in the script: `MAP` by GIF name, `MOVES` by frame data move id and clip (run `tools/frame_data/import_ufd_ssbu.py` first); rerunning skips GIFs already present.
 
 ## Street Fighter III: 3rd Strike (Baston)
